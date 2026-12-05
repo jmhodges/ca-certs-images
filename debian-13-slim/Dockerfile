@@ -3,7 +3,7 @@
 FROM debian:13-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0
 
 # Managed by tools/ccbump -- do not edit by hand.
-ARG DEBIAN_SNAPSHOT=20261123T000000Z
+ARG DEBIAN_SNAPSHOT=20261205T000000Z
 ARG CA_CERTIFICATES_VERSION=20250419+deb13u1
 
 # Pin apt at a snapshot.debian.org timestamp so the exact ca-certificates
