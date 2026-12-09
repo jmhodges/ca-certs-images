@@ -3,8 +3,8 @@
 FROM debian:forky@sha256:f3671d5a279b1ae356c7318ce6cdb84c600c2063d708ee97d3cce607bebfb85a
 
 # Managed by tools/ccbump -- do not edit by hand.
-ARG DEBIAN_SNAPSHOT=20261208T000000Z
-ARG CA_CERTIFICATES_VERSION=20261123
+ARG DEBIAN_SNAPSHOT=20261209T000000Z
+ARG CA_CERTIFICATES_VERSION=20261130
 
 # Pin apt at a snapshot.debian.org timestamp so the exact ca-certificates
 # version above stays fetchable forever, even after Debian's main mirror
